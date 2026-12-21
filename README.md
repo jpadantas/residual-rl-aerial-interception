@@ -11,7 +11,7 @@ The aeropropulsive modeling tool (*AsaMissileForge*) and 3-DOF flight simulator 
 
 To ensure transparency and reproducibility of the reinforcement learning methodology and empirical analysis, this repository provides:
 
-1. **Decoupled Gymnasium Guidance Wrapper (`src/guidance_rl/`)**: Reference Python implementation of the singularity-free velocity-aligned maneuver triad $\mathcal{F}_v$, the $SO(2)$-invariant 18-D observation projection, the five-level guidance hierarchy (Levels 0–4), the dual-timescale ($2.5\,\mathrm{Hz}/50\,\mathrm{Hz}$) control loop, and the physics-informed reward function, decoupled from the simulator backend through an abstract `FlightPlant3DOF` interface (paired with a minimal textbook point-mass plant for standalone smoke testing).
+1. **AsaMissileGym — Decoupled Gymnasium Guidance Wrapper (`src/asamissilegym/`)**: Reference Python implementation of the singularity-free velocity-aligned maneuver triad $\mathcal{F}_v$, the $SO(2)$-invariant 18-D observation projection, the five-level guidance hierarchy (Levels 0–4), the dual-timescale ($2.5\,\mathrm{Hz}/50\,\mathrm{Hz}$) control loop, and the physics-informed reward function, decoupled from the simulator backend through an abstract `FlightPlant3DOF` interface (paired with a minimal textbook point-mass plant for standalone smoke testing).
 2. **Complete Five-Seed Experimental Datasets (`data/`)**: Consolidated metrics, validation learning curves, $360^\circ$ polar capture envelopes (WEZ/NEZ), paired episode-level outcomes (ID and OOD), and showcase 3-DOF trajectories for all 60 trained policies across `AIM120C_PPO`, `9M96E2_PPO`, and `AIM120C_SAC`.
 3. **Reproduction and Statistical Verification Scripts (`scripts/`)**: One-command reproduction of all publication figures (PDF Type 42 and 300 DPI PNG), LaTeX summary tables, and exact paired McNemar and Wilcoxon signed-rank tests.
 
@@ -23,7 +23,7 @@ residual-rl-aerial-interception/
 │   ├── AIM120C_PPO/             # Domain A (air-launched supersonic), 5-seed PPO
 │   ├── 9M96E2_PPO/              # Domain B (vertical-launch air-defense), 5-seed PPO
 │   └── AIM120C_SAC/             # Domain A off-policy 5-seed SAC ablation
-├── src/guidance_rl/
+├── src/asamissilegym/
 │   ├── frames.py                # Velocity-aligned triad F_v and 18-D invariant observation
 │   ├── action_hierarchy.py      # Five-level guidance spectrum (L0–L4)
 │   ├── plant_interface.py       # Abstract 3-DOF plant interface + textbook demo stub

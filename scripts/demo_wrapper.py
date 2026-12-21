@@ -7,7 +7,7 @@ import numpy as np
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
-from guidance_rl import HierarchicalGuidanceEnv
+from asamissilegym import HierarchicalGuidanceEnv
 
 
 def verify_so2_invariance() -> None:

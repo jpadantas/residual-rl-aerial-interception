@@ -1,0 +1,26 @@
+{
+  "missile": "9M96E2",
+  "transfer_missile": "48N6E2",
+  "algo": "ppo",
+  "levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps": 45000,
+  "n_envs": 8,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_episodes": 120,
+  "val_episodes": 40,
+  "eval_freq": 9000,
+  "wez_aspects": 13,
+  "run_tag": "9M96E2_PPO",
+  "output_dir": "C:\\Users\\dantas\\Documents\\asa\\asa-missile\\asa-missile-sim\\results\\rl_paper"
+}

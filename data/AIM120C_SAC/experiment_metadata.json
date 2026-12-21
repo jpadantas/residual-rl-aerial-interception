@@ -1,0 +1,26 @@
+{
+  "missile": "AIM120C",
+  "transfer_missile": "DERBY",
+  "algo": "sac",
+  "levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps": 32000,
+  "n_envs": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_episodes": 120,
+  "val_episodes": 40,
+  "eval_freq": 8000,
+  "wez_aspects": 7,
+  "run_tag": "AIM120C_SAC",
+  "output_dir": "C:\\Users\\dantas\\Documents\\asa\\asa-missile\\asa-missile-sim\\results\\rl_paper"
+}

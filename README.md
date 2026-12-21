@@ -1,8 +1,8 @@
-# Hierarchical Guidance Priors for Reinforcement Learning in Supersonic Aerial Interception
+# AsaMissileGym — Residual Reinforcement Learning for High-Speed Aerial Interception
 
-Companion repository containing the decoupled Gymnasium RL guidance wrapper, multi-seed experimental datasets, statistical verification scripts, and figure/table reproduction pipeline for the manuscript:
+Companion repository containing **AsaMissileGym** (the decoupled Gymnasium RL guidance wrapper), multi-seed experimental datasets, statistical verification scripts, and figure/table reproduction pipeline for the manuscript:
 
-> **Hierarchical Guidance Priors for Reinforcement Learning in Supersonic Aerial Interception**  
+> **Residual Reinforcement Learning for High-Speed Aerial Interception**  
 > Joao P. A. Dantas (IEAv / ITA)
 
 ## Scope and Institutional Access Notice

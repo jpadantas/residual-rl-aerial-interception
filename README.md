@@ -5,6 +5,9 @@ Companion repository containing **AsaMissileGym** (the decoupled Gymnasium RL gu
 > **Residual Reinforcement Learning for High-Speed Aerial Interception**  
 > Joao P. A. Dantas (IEAv / ITA)
 
+![Three-dimensional Tacview visualizations of Domain A and Domain B engagements](assets/tacview_showcase.png)
+*Three-dimensional Tacview visualizations of real AsaMissileSim engagements across Domain A (air-launched supersonic interception against a 7.5G evader) and Domain B (vertical-launch surface-to-air stratospheric interception).*
+
 ## Scope and Institutional Access Notice
 
 The aeropropulsive modeling tool (*AsaMissileForge*) and 3-DOF flight simulator (*AsaMissileSim*) used in this study are institutional defense software developed at the Institute for Advanced Studies (IEAv). Due to institutional defense access restrictions, their source code, C++ templates, and aerodynamic/propulsive databases cannot be publicly distributed.
